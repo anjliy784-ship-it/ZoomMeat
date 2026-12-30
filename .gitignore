@@ -7,6 +7,8 @@ venv/
 # Environment variables (NEVER push secrets to GitHub!)
 .env
 .env.local
+client/.env
+server/.env
 
 # Build outputs
 dist/
